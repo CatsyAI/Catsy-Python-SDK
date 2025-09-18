@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: catsy-python
+Version: 1.1
+Summary: Catsy Python SDK
+Home-page: 
+Author: Catsy
+Author-email: 
+Requires-Python: >=3.10

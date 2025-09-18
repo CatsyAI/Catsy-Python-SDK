@@ -1,0 +1,50 @@
+[
+  {
+    "number": "101-catsy-example",
+    "product_line": "CAS",
+    "total_quantity_on_hand": "0",
+    "name": "Test Item 101 Pushed from Python"
+  },
+  {
+    "attachment-method": "PLATE",
+    "featured": "No",
+    "tax_status": "Taxable",
+    "load_capacity": "325 LBS",
+    "number": "102-catsy-example",
+    "swivel-radius": "4\"",
+    "post_status": "Publish",
+    "wheel_color": "GRAY ON TAN",
+    "tread_width": "1.25\"",
+    "stock_status": "instock",
+    "visibility": "Catalog/search",
+    "weight": "2.1",
+    "operating_temp": "-30°F TO 140°F",
+    "product_line": "CAS",
+    "sold_individually": "No",
+    "name": "Test Item 102 Pushed from Python",
+    "primary_image": "4064938588",
+    "product_permalink": "www.catsy.com",
+    "grouped_items": "Choose a grouped product...",
+    "downloadable": "No",
+    "series": "20",
+    "overall-height": "6 5/16\""
+  },
+  {
+    "attachment-method": "PLATE",
+    "featured": "No",
+    "tax_status": "Taxable",
+    "load_capacity": "200 LBS",
+    "number": "103-catsy-example",
+    "swivel-radius": "4\"",
+    "post_status": "Publish",
+    "stock_status": "instock",
+    "visibility": "Hidden",
+    "weight": "2.1",
+    "operating_temp": "-30°F TO 140°F",
+    "update_date": 1517856081434,
+    "product_line": "CAS",
+    "sold_individually": "No",
+    "name": "Test Item 103 Pushed from Python",
+    "grouped_items": "Choose a grouped product..."
+  }
+]
